@@ -74,3 +74,16 @@ Dataset available on Kaggle.
 This project is an experimental academic implementation.
 Its predictions are not clinically validated and should
 not replace conventional blood group testing.
+## Application Screenshots
+
+### Home Page
+
+![Home Page](home.png)
+
+### Fingerprint Feature Extraction
+
+![Feature Extraction](feature_extraction.png)
+
+### Blood Group Prediction
+
+![Prediction Result](prediction.png)
